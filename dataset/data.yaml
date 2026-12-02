@@ -1,0 +1,8 @@
+path: D:/Workspace/AI_Vin/Phase_2-Track_4/Lab/K5-L3-Track4-DAY18-TranDuyManh-2A202603998-2DPerceptionVisionApp/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: aim_pinch
+  1: tear_open
+  2: seal_fist

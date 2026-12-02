@@ -1,0 +1,5 @@
+RiftWeaver Dataset Summary (Source-Split Verified)
+====================================================
+[TRAIN] sessions=['hagrid_train', 'synth_twohand_train'] | images=201 (negatives=15, auto_empty=0) | boxes: aim_pinch=70, tear_open=84, seal_fist=68
+[VAL] sessions=['hagrid_val'] | images=59 (negatives=5, auto_empty=0) | boxes: aim_pinch=18, tear_open=18, seal_fist=18
+[TEST] sessions=['hagrid_test'] | images=66 (negatives=6, auto_empty=0) | boxes: aim_pinch=20, tear_open=20, seal_fist=20

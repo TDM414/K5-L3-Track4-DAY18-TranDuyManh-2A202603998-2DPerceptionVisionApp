@@ -1,0 +1,17 @@
+Kết quả test: mAP50 = 0.931, mAP50-95 = 0.789, Precision = 1.000, Recall = 0.933, F1 = 0.966
+
+Weights: models\final.pt
+Locked conf (from val): 0.55 | IoU match: 0.50
+Test images: 66 | Total TP=56, FP=0, FN=4
+Mean inference latency: 20.70 ms/frame
+
+Per-class metrics at locked threshold:
+  - aim_pinch   : TP= 17 FP=  0 FN=  3 | P=1.000 R=0.850 F1=0.919
+  - tear_open   : TP= 20 FP=  0 FN=  0 | P=1.000 R=1.000 F1=1.000
+  - seal_fist   : TP= 19 FP=  0 FN=  1 | P=1.000 R=0.950 F1=0.974
+
+Error images found: 4 (exported 4 to docs/errors/)
+  * error_01_hagrid_test__hagrid_test_0009.jpg: FP=0, FN=1 | FN: missed aim_pinch
+  * error_02_hagrid_test__hagrid_test_0016.jpg: FP=0, FN=1 | FN: missed aim_pinch
+  * error_03_hagrid_test__hagrid_test_0018.jpg: FP=0, FN=1 | FN: missed aim_pinch
+  * error_04_hagrid_test__hagrid_test_0053.jpg: FP=0, FN=1 | FN: missed seal_fist
